@@ -991,6 +991,24 @@ ul, ol {
   font-size: 13px;
 }
 
+.footer-info {
+  text-align: right;
+}
+
+.footer-icp {
+  margin-top: 6px;
+}
+
+.footer-icp a {
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.footer-icp a:hover {
+  color: rgba(255, 255, 255, 0.75);
+}
+
 /* ========== 返回顶部 ========== */
 .back-top {
   position: fixed;
@@ -1158,6 +1176,10 @@ ul, ol {
 
   .footer-inner {
     flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-info {
     text-align: center;
   }
 }
